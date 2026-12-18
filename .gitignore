@@ -1,0 +1,5 @@
+run
+*.out
+*.exe
+in.txt
+out.txt
