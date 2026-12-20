@@ -1,5 +1,4 @@
 //String to Integer (atoi) Rules:
-
     /*Spaces: Ignore any spaces at the very beginning.
     1. Sign: Check if the first non-space character is + (positive) or - (negative). If there is no sign, assume it is positive.
     2. Digits: Read numbers digit by digit. Stop reading as soon as you hit a letter, space, or any other non-digit character.
